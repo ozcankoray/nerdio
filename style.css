@@ -1,0 +1,97 @@
+:root {
+  --paper: #F5F1E8;
+  --surface: #FBF8F1;
+  --ink: #152126;
+  --ink-soft: #59666A;
+  --accent: #145B5A;
+  --rule: #DED8CC;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0C1418;
+    --surface: #101A1F;
+    --ink: #F4F0E7;
+    --ink-soft: #B8C0BF;
+    --accent: #79C9C4;
+    --rule: #29383E;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 0 1.25rem 5rem;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 17px/1.65 ui-serif, Georgia, "Times New Roman", serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+main { max-width: 40rem; margin: 0 auto; }
+
+header {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 2.5rem 0 1.5rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.wordmark {
+  font: 700 1.05rem/1 ui-sans-serif, -apple-system, "Segoe UI", sans-serif;
+  letter-spacing: 0.02em;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+nav { margin-top: 0.85rem; display: flex; gap: 1.25rem; }
+
+nav a {
+  font: 500 0.9rem/1 ui-sans-serif, -apple-system, "Segoe UI", sans-serif;
+  color: var(--ink-soft);
+  text-decoration: none;
+}
+
+nav a:hover, nav a[aria-current="page"] { color: var(--accent); }
+
+h1 {
+  font-size: 2rem;
+  line-height: 1.2;
+  margin: 2.25rem 0 0.5rem;
+  letter-spacing: -0.015em;
+}
+
+h2 {
+  font: 600 1.15rem/1.35 ui-sans-serif, -apple-system, "Segoe UI", sans-serif;
+  margin: 2.25rem 0 0.6rem;
+}
+
+.effective {
+  font: 500 0.85rem/1.4 ui-sans-serif, -apple-system, "Segoe UI", sans-serif;
+  color: var(--ink-soft);
+  margin: 0 0 1.5rem;
+}
+
+p, li { color: var(--ink); }
+li { margin-bottom: 0.5rem; }
+ul { padding-left: 1.25rem; }
+
+a { color: var(--accent); }
+
+.contact {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  padding: 1rem 1.25rem;
+  margin-top: 0.75rem;
+}
+
+footer {
+  max-width: 40rem;
+  margin: 3.5rem auto 0;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--rule);
+  font: 400 0.85rem/1.5 ui-sans-serif, -apple-system, "Segoe UI", sans-serif;
+  color: var(--ink-soft);
+}
